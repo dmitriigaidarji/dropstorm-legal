@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Pegfall</title>
+<meta name="description" content="Privacy Policy for Pegfall, a Plinko roguelike for iPhone and iPad.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <p class="eyebrow">Pegfall for iPhone &amp; iPad</p>
+    <h1>Privacy Policy</h1>
+    <p class="updated">Effective 18 December 2026</p>
+  </header>
+
+  <a class="back" href="index.html">← Legal</a>
+
+  <h2>The short version</h2>
+  <p>Pegfall has no accounts, no ads, no analytics, and no tracking software of any
+  kind. It contains no third-party SDKs. Nothing you do in the game is sold, shared with
+  advertisers, or used to build a profile of you.</p>
+  <p>The game needs no network connection to play, and we operate no servers. Three
+  optional things touch the network at all, and every one of them runs on Apple's
+  infrastructure: <strong>Game Center</strong> leaderboards and achievements,
+  <strong>iCloud</strong> for keeping your own progress in step between your own
+  devices, and the <strong>App Store</strong> for the one optional in-app purchase.
+  None of them gives the developer your name, your email address, your payment
+  details, or your Apple Account identifier.</p>
+
+  <h2>Who this policy is from</h2>
+  <p>Pegfall ("the game"), listed on the App Store as Pegfall Roguelike, is developed
+  and published by GAICOMTEL SRL ("we", "us"), the data controller for the limited data
+  described below. This policy covers the Pegfall app for iPhone and iPad, bundle
+  identifier <code>com.gaicomtel.pegfall</code>. Contact:
+  <a href="mailto:info@gaicomtel.com">info@gaicomtel.com</a>.</p>
+
+  <h2>What stays on your device</h2>
+  <p>The game keeps your progress in one file in its own Application Support folder on
+  the device: the run in progress, the challenges you have completed, the items you have
+  discovered, your statistics, and your settings. The file is in the app's own
+  container, is not readable by other apps, and is never transmitted to us. Deleting the
+  app deletes it.</p>
+  <p>The only thing the game keeps in the system's app preferences (UserDefaults) is a
+  note of whether it has already shown Apple's standard "rate this app" prompt for the
+  current version, so that it does not ask twice. The privacy manifest shipped inside
+  the app declares no collected data types and no tracking, and lists that one use of
+  UserDefaults under Apple's reason <code>CA92.1</code> — reading and writing the app's
+  own preferences.</p>
+
+  <h2>Tilt controls and the motion sensor</h2>
+  <p>With <strong>Tilt the phone to tip the board</strong> on — it is on by default and
+  can be turned off in the game's Settings — the game reads the device's motion sensor
+  (Apple's Core Motion) while you are on the board, to measure how far the device is
+  rolled left or right. That reading is used on the spot to tip the board and is then
+  discarded. It is processed entirely on the device, it is never stored, and it is
+  never sent anywhere. The game keeps no calibration: tilt is measured against gravity
+  each time. Turning the setting off stops the sensor being read at all.</p>
+
+  <h2>iCloud: your progress, in your own account</h2>
+  <p>If you are signed in to iCloud, the game mirrors your progress to
+  <strong>your own iCloud key-value storage</strong> — a small store that Apple keeps
+  for each app inside your iCloud account. The game writes exactly one entry there,
+  named <code>meta.v1</code>, which holds:</p>
+  <ul>
+    <li>whether you have cleared Act 1, which of the fifteen challenges you have
+    completed, which items you have discovered, and whether you have finished the
+    opening tutorial;</li>
+    <li>your statistics: runs started, runs won, best round, total rounds cleared, best
+    single landing, and your best daily-run score for each date you played one;</li>
+    <li>the starting kit you last chose, and a copy of your settings. Settings are not
+    applied from one device to another — each device keeps its own.</li>
+  </ul>
+  <p>The run in progress is <em>not</em> mirrored; it stays on the device it is being
+  played on. Nothing in the entry identifies you, and it contains no purchase
+  information — whether you own the Full Game is known to Apple's App Store, not stored
+  by the game.</p>
+  <p>This storage belongs to <em>you</em>, not to us. It sits inside your iCloud
+  account, and the developer cannot read it, list it, or recover it. Nothing is uploaded
+  to any server we control, because there is no server we control.</p>
+  <p>The game has no switch of its own for this. If you are not signed in to iCloud,
+  nothing is uploaded and the rest of the game is unaffected — it is fully playable with
+  the network off entirely.</p>
+
+  <h2>Game Center: leaderboards and achievements</h2>
+  <p>If you are signed in to Game Center, the game submits scores to three leaderboards
+  when a run ends — <strong>Best Round</strong> (most rounds cleared in a run),
+  <strong>Best Landing</strong> (your best single landing in a run), and
+  <strong>Daily Run</strong> (your score on the daily run) — and reports each of fifteen
+  achievements, one per in-game challenge, when you complete it. What travels is the
+  score or the achievement and, from Apple, the public display name (alias) and avatar
+  Game Center already publishes for you.</p>
+  <p>Game Center is operated by Apple. Your Apple Account, your real name, and your
+  email address are never shared with us — we only ever see the public alias Apple
+  chooses to show. Apple's handling of this data is governed by the
+  <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>.</p>
+  <p>You can opt out entirely by signing out of Game Center in your device's Settings,
+  or by declining to sign in when the game offers. The game remains fully playable;
+  only the leaderboards and achievements go.</p>
+
+  <h2>The in-app purchase</h2>
+  <p>The one optional purchase, the Full Game, is sold and processed by Apple through
+  the App Store. The game asks Apple's StoreKit whether you own it, and Apple answers
+  yes or no. We never see your card, your billing address, your Apple Account, or who
+  you are; App Store Connect gives us only aggregate sales figures. Apple's handling of
+  purchase data is governed by the
+  <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>.</p>
+
+  <h2>What the game never collects</h2>
+  <ul>
+    <li>No advertising identifier (IDFA), and no advertising or measurement networks.</li>
+    <li>No analytics, crash-reporting, or attribution SDKs. No third-party SDKs at all.</li>
+    <li>No location, contacts, photos, microphone, camera, health, or calendar access.
+    The motion sensor is read only as described above, and never leaves the device.</li>
+    <li>No email address, phone number, or postal address.</li>
+    <li>No browsing history and no tracking of you across other apps or websites.</li>
+    <li>No payment information. The Full Game is sold by Apple; no card or billing
+    detail reaches us.</li>
+  </ul>
+  <p>We do not sell personal information, and we do not share it for advertising or
+  cross-context behavioural purposes. The App Store privacy label for this app reads
+  "Data Not Collected", and that is meant literally.</p>
+
+  <h2>Children</h2>
+  <p>Pegfall does not knowingly collect personal information from anyone, children
+  included. The only identity the game ever touches is the Game Center alias Apple
+  already publishes, which a parent or guardian can manage or disable through Screen
+  Time and Family Sharing on the device. The game has no chat, no messaging, and no
+  multiplayer, so there is no way for another player to contact a child through it. The
+  in-app purchase can be blocked, or put behind Ask to Buy, with the same Screen Time and
+  Family Sharing controls.</p>
+
+  <h2>Your choices, and deleting your data</h2>
+  <ul>
+    <li><strong>Stop all leaderboard data.</strong> Sign out of Game Center in your
+    device's Settings. Scores and achievements stop being submitted immediately.</li>
+    <li><strong>Stop all iCloud data.</strong> Sign out of iCloud on the device. If
+    Pegfall appears in the list of apps using iCloud under Settings → [your name] →
+    iCloud, turning it off there stops it too.</li>
+    <li><strong>Delete what is stored in iCloud.</strong> If Pegfall is listed under
+    Settings → [your name] → iCloud → Manage Account Storage, you can delete its data
+    there. Apple does not always list key-value storage this small in that screen; it is
+    also removed if you delete your iCloud data through
+    <a href="https://privacy.apple.com/">Apple's privacy portal</a>. It is your account,
+    so this is entirely in your hands — we have no access to it and cannot do it for
+    you.</li>
+    <li><strong>Delete local data.</strong> Delete the app. If your iCloud copy still
+    exists, installing the game again brings back your completed challenges, discoveries
+    and statistics from it.</li>
+    <li><strong>Game Center scores and achievements.</strong> These live with Apple;
+    requests to remove them are handled through <a href="https://privacy.apple.com/">Apple's
+    privacy portal</a>.</li>
+    <li><strong>Stop the motion sensor.</strong> Turn off <strong>Tilt the phone to tip
+    the board</strong> in the game's Settings.</li>
+  </ul>
+  <p>If you are in the EU/EEA, the UK, California, or another region with statutory
+  privacy rights, you may exercise them by writing to
+  <a href="mailto:info@gaicomtel.com">info@gaicomtel.com</a>. Because we hold no
+  account, no email address, no database, and no identifier that points at you, the
+  honest answer to most such requests is that we hold nothing about you at all.</p>
+
+  <h2>Retention</h2>
+  <p>On-device data lives until you delete it or delete the app. Your iCloud entry
+  lives in your own account until you remove it. Motion readings are not retained at
+  all. Game Center scores and achievements are retained by Apple under Apple's own
+  policies, as is the record of your purchase — deleting the game does not lose it,
+  which is what lets you restore the Full Game later.</p>
+
+  <h2>Security and where data is held</h2>
+  <p>All network traffic goes to Apple's services — Game Center, iCloud, and the App
+  Store — over encrypted connections. We operate no servers and hold no database. Apple
+  stores Game Center, iCloud and purchase data on its infrastructure, which may be
+  located outside your country; Apple's transfer safeguards apply.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, the revised version is posted at this address with a new
+  effective date. Material changes to what the game collects will be described here
+  before the version that makes them ships.</p>
+
+  <h2>Contact</h2>
+  <p>The data controller for the data described above is:</p>
+  <p>GAICOMTEL SRL<br>
+  Tiraspol 5, ap. 53<br>
+  Balti, Republic of Moldova<br>
+  <a href="mailto:info@gaicomtel.com">info@gaicomtel.com</a></p>
+  <p>Privacy questions and deletion requests go to that address, by email or by post.</p>
+
+  <footer>
+    <p><a href="index.html">Legal</a> · <a href="terms.html">Terms of Service</a> ·
+    <a href="support.html">Support</a><br>
+    © 2026 GAICOMTEL SRL</p>
+  </footer>
+</main>
+</body>
+</html>
