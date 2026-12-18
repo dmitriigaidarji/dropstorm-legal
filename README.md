@@ -1,12 +1,12 @@
-# pegfall-legal
+# dropstorm-legal
 
-The Privacy Policy, Terms of Service and Support page for **Pegfall** (App Store name
-"Pegfall Roguelike"), the iPhone and iPad game published by GAICOMTEL SRL, served as
+The Privacy Policy, Terms of Service and Support page for **Dropstorm** (App Store name
+"Dropstorm: Ball Drop Roguelike"), the iPhone and iPad game published by GAICOMTEL SRL, served as
 static pages on GitHub Pages. These are the URLs App Store Connect points at.
 
-- Privacy Policy — https://dmitriigaidarji.github.io/pegfall-legal/privacy.html
-- Terms of Service — https://dmitriigaidarji.github.io/pegfall-legal/terms.html
-- Support URL — https://dmitriigaidarji.github.io/pegfall-legal/support.html
+- Privacy Policy — https://dmitriigaidarji.github.io/dropstorm-legal/privacy.html
+- Terms of Service — https://dmitriigaidarji.github.io/dropstorm-legal/terms.html
+- Support URL — https://dmitriigaidarji.github.io/dropstorm-legal/support.html
 
 ## What's here
 
@@ -40,7 +40,7 @@ game does. They currently state:
   the Full Game again. Restore is the **Restore purchases** button in Settings →
   Purchases and on the Full Game screen (`AppStore.sync()`); entitlements are also
   re-read at every launch.
-- **Local storage** is one JSON file, `Application Support/Pegfall/save.json` (meta
+- **Local storage** is one JSON file, `Application Support/Dropstorm/save.json` (meta
   progress, settings, run in progress). UserDefaults holds only the
   `reviewRequested-<version>` flag. There is **no tilt calibration** stored.
 - **iCloud** is the key-value store (`NSUbiquitousKeyValueStore`), one key, `meta.v1`:
