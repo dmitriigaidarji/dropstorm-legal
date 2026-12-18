@@ -52,10 +52,9 @@ game does. They currently state:
   update both privacy.html ("Your choices") and support.html.
 - **Game Center**: three leaderboards — Best Round (`pegfall.best_round`), Best
   Landing (`pegfall.best_landing`, before the stakes multiplier), Daily Run
-  (`pegfall.daily_score`) — posted when a run ends (lost, won or abandoned), and fifteen
-  achievements, one per challenge, reported once at completion and only if signed in
-  then. The support page tells players that missed reports are not resent; if a resync
-  is added, change that answer.
+  (`pegfall.daily_score`, a recurring board that resets daily) — posted when a run ends (lost, won or abandoned), and fifteen
+  achievements, one per challenge, reported at completion and re-sent on every
+  Game Center sign-in, so ones earned while signed out catch up.
 - **Tilt** reads Core Motion gravity only on the board with the setting on, is never
   stored or sent, has a small dead zone and no calibration, and can be turned off in
   Settings → Controls. The Stillness boss locks it.
